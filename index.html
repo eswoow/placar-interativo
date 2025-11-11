@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placar de Jogos</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body onload="onLoad()">
+    <h1>Placar de jogos</h1>
+    <div>
+        <div>
+            <h2>Informações</h2>
+            <label for="nomeCompeticao">Nome da competição</label>
+            <input type="text" name="nomeCompeticao" id="nomeCompeticao">
+            <br>
+            <label for="equipeCasa">Nome da equipe da casa</label>
+            <input type="text" name="equipeCasa" id="equipeCasa">
+            <br>
+            <label for="equipeVisit">Nome da equipe visitante</label>
+            <input type="text" name="equipeVisit" id="equipeVisit">
+            <br>
+            <label for="interv">Haverá algum tempo?</label>
+            <input type="checkbox" name="interv" id="interv" onclick="tempoConfig()">
+        </div>
+        <br>
+        <div id="div-tempo">
+            <h2>Tempo</h2>
+            <label for="partes">Partes: </label>
+            <input type="number" name="partes" id="partes">
+            <br>
+            <label for="tempoCadaParte">Tempo de cada parte (em minutos): </label>
+            <input type="number" name="tempoCadaParte" id="tempoCadaParte">
+            <br>
+        </div>
+        <br>
+        <div>
+            <h2>Informações miscelâneas</h2>
+            <label for="pontuacaoMax">Pontuação Maxima: </label>
+            <input type="number" name="pontuacaoMax" id="pontuacaoMax">
+        </div>
+    </div>
+    <br>
+    <button onclick="concluirPrep()">Concluir</button>
+</body>
+</html>

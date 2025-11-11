@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placar</title>
+    <link rel="stylesheet" href="../css/placar.css">
+    <script src="../js/placar.js" defer></script>
+</head>
+<body>
+    <h2 id="nomeCompet">Competição</h2>
+
+    <div id="placar">
+        <div class="equipe">
+            <h3 id="equipCasaNome">Equipe Casa</h3>
+            <p id="pontosCasa" class="pontuacao">0</p>
+            <div class="botoes">
+                <button onclick="alterarPontuacao('casa', 1)">+1</button>
+                <button onclick="alterarPontuacao('casa', 2)">+2</button>
+                <button onclick="alterarPontuacao('casa', -1)">-1</button>
+            </div>
+        </div>
+
+        <div class="equipe">
+            <h3 id="equipVisitNome">Equipe Visitante</h3>
+            <p id="pontosVisit" class="pontuacao">0</p>
+            <div class="botoes">
+                <button onclick="alterarPontuacao('visit', 1)">+1</button>
+                <button onclick="alterarPontuacao('visit', 2)">+2</button>
+                <button onclick="alterarPontuacao('visit', -1)">-1</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="cronometro">
+        <h3>Tempo de Jogo</h3>
+        <p id="tempo">00:00</p>
+        <div class="botoes">
+            <button onclick="iniciarJogo()">Iniciar</button>
+            <button onclick="pausarJogo()">Pausar</button>
+            <button onclick="encerrarJogo()">Terminar</button>
+        </div>
+    </div>
+
+    <div id="historico">
+        <h3>Histórico de Eventos</h3>
+        <ul id="listaHistorico">
+            <li>Nenhum evento ainda.</li>
+        </ul>
+    </div>
+
+    <div class="controle">
+        <button onclick="resetPlacar()">Reiniciar Placar</button>
+    </div>
+</body>
+</html>
